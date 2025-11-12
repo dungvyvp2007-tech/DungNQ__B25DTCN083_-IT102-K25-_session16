@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char str[] = "Lap trinh C";  
+    int i;
+
+    printf("Chuoi ban dau: %s\n", str);
+
+    printf("Chuoi dao nguoc: ");
+    for (i = strlen(str) - 1; i >= 0; i--) {
+        printf("%c", str[i]);
+    }
+}
+
